@@ -2,7 +2,7 @@
 title: 内容创业三角形：用 AI 串起内容、产品和营销
 ---
 
-![内容创业三角形]({{ '/assets/images/content-entrepreneurship-triangle.png' | relative_url }})
+![内容创业三角形：内容、产品、营销相互支撑，AI 串联工作流]({{ '/assets/images/content-entrepreneurship-triangle.svg' | relative_url }})
 
 这是我花了三年时间打磨出来的**内容创业三角形**：三个顶点分别是内容（CONTENT）、产品（PRODUCT）和营销（MARKETING），中心是 AI。
 

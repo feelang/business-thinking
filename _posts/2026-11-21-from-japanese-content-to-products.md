@@ -4,7 +4,7 @@ title: 日语内容创业：积累了三年内容，为什么现在要做产品
 
 我在[《内容创业三角形：用 AI 串起内容、产品和营销》]({{ site.baseurl }}{% post_url 2026-10-05-content-entrepreneurship-triangle %})中总结过自己的创业模型：
 
-![内容创业三角形]({{ '/assets/images/content-entrepreneurship-triangle.png' | relative_url }})
+![内容创业三角形：内容、产品、营销相互支撑，AI 串联工作流]({{ '/assets/images/content-entrepreneurship-triangle.svg' | relative_url }})
 
 三角形的三个顶点分别是「内容」「产品」和「营销」。它们你中有我、我中有你，相互支撑，也能相互转化。AI 位于三角形的中心，主要起到加速推进的作用。而我要做的，就是围绕这三个顶点发挥想象力，借助 AI 把想法落地。
 

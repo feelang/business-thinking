@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="title description">
+  <title id="title">内容创业三角形</title>
+  <desc id="description">内容、产品、营销构成相互支撑、相互转化的三角形。内容持续积累，产品实现变现，营销获取流量。AI 位于中心，串联工作流，提升运营效率。</desc>
+
+  <rect x="1" y="1" width="758" height="518" rx="24" fill="#fffefa" stroke="#dedfd8" stroke-width="2"/>
+
+  <!-- The three sides represent mutual support and transformation. -->
+  <path d="M380 85 L151 420 H609 Z" fill="#eef4f0" stroke="#86a99a" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- AI connects all three business activities. -->
+  <path d="M380 274 V85 M380 274 L151 420 M380 274 L609 420" fill="none" stroke="#86a99a" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+
+  <g font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <g>
+      <rect x="246" y="28" width="268" height="125" rx="18" fill="#f9fcf9" stroke="#5e8f7e" stroke-width="2"/>
+      <text x="380" y="56" fill="#527e6e" font-size="17" font-weight="600" letter-spacing="2">CONTENT</text>
+      <text x="380" y="95" fill="#204d40" font-size="33" font-weight="700">内容</text>
+      <text x="380" y="130" fill="#435b50" font-size="23">持续积累，做厚内容</text>
+    </g>
+    <g>
+      <rect x="24" y="356" width="254" height="125" rx="18" fill="#fff9eb" stroke="#bb9960" stroke-width="2"/>
+      <text x="151" y="384" fill="#93713a" font-size="17" font-weight="600" letter-spacing="2">PRODUCT</text>
+      <text x="151" y="423" fill="#785820" font-size="33" font-weight="700">产品</text>
+      <text x="151" y="458" fill="#6e5a37" font-size="23">通过产品实现变现</text>
+    </g>
+    <g>
+      <rect x="482" y="356" width="254" height="125" rx="18" fill="#f1f5fb" stroke="#7998b9" stroke-width="2"/>
+      <text x="609" y="384" fill="#527493" font-size="17" font-weight="600" letter-spacing="2">MARKETING</text>
+      <text x="609" y="423" fill="#355676" font-size="33" font-weight="700">营销</text>
+      <text x="609" y="458" fill="#4a6279" font-size="23">内容营销获取流量</text>
+    </g>
+
+    <circle cx="380" cy="274" r="85" fill="#28645b" stroke="#fffefa" stroke-width="5"/>
+    <text x="380" y="253" fill="#ffffff" font-size="44" font-weight="700" letter-spacing="1">AI</text>
+    <text x="380" y="286" fill="#ffffff" font-size="21" font-weight="600">串联工作流</text>
+    <text x="380" y="315" fill="#e3f0e8" font-size="20">提升运营效率</text>
+
+    <rect x="288" y="400" width="184" height="40" rx="20" fill="#fffefa" stroke="#86a99a" stroke-width="1.5"/>
+    <text x="380" y="426" fill="#42695b" font-size="17" font-weight="600">相互支撑 · 相互转化</text>
+  </g>
+</svg>
