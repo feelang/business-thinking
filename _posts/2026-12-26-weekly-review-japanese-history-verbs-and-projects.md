@@ -14,9 +14,9 @@ title: 【本周总结】日语史专栏动笔、动词课打磨与项目管理
 
 《日语动词从入门到精通》正在打磨第一课，计划下周完成剩下的工作，开始上架。这周还发现了一个学习日语词源的网站 [Minamoto](https://minamoto.wiki/)，想到可以参考它的呈现方式做一个 JLPT 语法网站，以后放到 `hefengcloud.com` 上。目前还只是个想法。
 
-这周也调整了 [HefengStudio]({% post_url 2026-12-25-adding-projects-to-hefengstudio-to-improve-execution %})。Operations 新增了 Projects 标签页，集中列出手头正在做的项目。以后开工先打开这个页面，从里面选一个当时想推进的项目。每天可以做不同的事，关键是回到同一个项目时，还能接着上次的进度做深、做透。
+这周也调整了 [HefengStudio]({{ site.baseurl }}{% post_url 2026-12-25-adding-projects-to-hefengstudio-to-improve-execution %})。Operations 新增了 Projects 标签页，集中列出手头正在做的项目。以后开工先打开这个页面，从里面选一个当时想推进的项目。每天可以做不同的事，关键是回到同一个项目时，还能接着上次的进度做深、做透。
 
-Products 按 4P 框架管理产品，新增了 Promotion，用来记录每个产品的推广思路。PDF 电子书从产品列表移除，以后用来引导读者加微信。Marketing 的 Social Media 则加了「下次内容更新日期」，提醒自己什么时候该准备新内容。这也对应了我这周写的札记：[以「周」为单位安排社媒内容]({% post_url 2026-12-24-plan-social-media-content-by-week %})。
+Products 按 4P 框架管理产品，新增了 Promotion，用来记录每个产品的推广思路。PDF 电子书从产品列表移除，以后用来引导读者加微信。Marketing 的 Social Media 则加了「下次内容更新日期」，提醒自己什么时候该准备新内容。这也对应了我这周写的札记：[以「周」为单位安排社媒内容]({{ site.baseurl }}{% post_url 2026-12-24-plan-social-media-content-by-week %})。
 
 ## 三、营销：继续发助词短视频，改进历史视频的阅读页面
 
