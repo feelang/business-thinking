@@ -4,7 +4,7 @@ title: 给 HefengStudio 加上 Projects，提高执行力
 
 HefengStudio 的 Business 模块包含六个页面：Leadership、Marketing、Sales、Products、Operations 和 Cash Flow，设计灵感来自《How to Grow Your Small Business》。我目前在读另一本商业书《The Business Book》，也打算把书中的知识转化为新的产品功能。
 
-本周，我用 Codex 优化了其中三个页面：Operations、Marketing 和 Products。其中最重要的改动，是在 Operations 中新增了 Projects，希望以做项目的方式提高执行力，同时把产品和内容持续做深、做透。
+本周，我用 Codex 优化了其中三个页面：Operations、Marketing 和 Products。其中最重要的改动，是在 Operations 中新增了 Projects，**希望以做项目的方式提高执行力，同时把产品和内容持续做深、做透**。
 
 ## 一、Operations 页面
 
@@ -32,7 +32,7 @@ Social Media 标签页用表格管理各个社媒账号，字段包括：
 
 其中「下次更新日期」是新增字段，日期临近时会以颜色提示。
 
-三、Products 页面
+## 三、Products 页面
 
 改版后，页面按 4P 框架（Product、Price、Place、Promotion）组织，用来管理产品的定价、渠道和推广，并计算销售总额。后续计划让 Promotion 与 Marketing 联动，但目前还没想到合适的方案，暂时用文字描述代替。
 
